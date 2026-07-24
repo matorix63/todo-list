@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+} 
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+#app {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+aside {
+    width: 220px;
+    flex-shrink: 0;
+}
+
+main {
+    flex: 1;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px;
+}
+
+#project-list button {
+    width: 100%;
+    text-align: left;
+    padding: 8px;
+    border: none;
+    background: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#project-list button:hover {
+    background: #e0e0e0;
+}
+
+#project-list button:active {
+    background: #d7d7f8;
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+textarea,
+select,
+button {
+    padding: 6px 8px;
+}
+
+button {cursor: pointer;}
+
+.todo {
+    background: white;
+    border-left: 6px solid gray;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.priority-low {
+    border-left-color: #4caf50;
+}
+.priority-medium {
+    border-left-color: #ff9800;
+}
+
+.priority-high {
+    border-left-color: #f44336;
+}
+
+.todo-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.todo-title {
+    flex: 1;
+}
+
+.completed .todo-title {
+    text-decoration: none;
+    color: #888;
+}
+
+.todo-due-date {
+    color: #555;
+}
+
+.delete-button {
+    border: none;
+    background: none;
+    color: #f44336;
+}
+
+.edit-form {
+    padding: 8px 8px 12px;
+    border-top: 1px solid #eee
+}
+
+.edit-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
