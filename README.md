@@ -10,4 +10,4 @@ A project-based todo app built for the Todo List project from The Odin Project.
 
 ## Live demo
 
-[todo-list](https://matorix63.github.io/todo-list/)
+[Todo List Live Demo](https://matorix63.github.io/todo-list/)
